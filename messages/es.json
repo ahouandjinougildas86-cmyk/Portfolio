@@ -1,0 +1,85 @@
+{
+    "Metadata": {
+        "title": "Gildas Ahouandjinou | Desarrollador Full-Stack y Analista de datos",
+        "description": "Desarrollador Full-Stack Web y Móvil y analista de datos bioestadísticos, disponible para proyectos freelance."
+    },
+    "Hero": {
+        "photoAlt": "Retrato de Gildas Ahouandjinou",
+        "badge": "Disponible para proyectos freelance",
+        "greeting": "Hola, soy",
+        "title": "Desarrollador Full-Stack y Analista de datos",
+        "subtitle": "Diseño aplicaciones web y móviles que ofrecen una experiencia de usuario excepcional con Next.js, Vue.js, Node.js, Dart y Tailwind CSS. Transformo sus ideas en soluciones digitales eficientes y a medida, y convierto datos biomédicos y de campo en análisis claros y confiables.",
+        "ctaWork": "Ver mis proyectos",
+        "ctaContact": "Hablemos"
+    },
+    "Projects": {
+        "title": "Mis proyectos",
+        "subtitle": "Productos reales que diseñé, desarrollé y entregué.",
+        "live": "Ver demo en vivo",
+        "busway": {
+            "name": "Busway Africa",
+            "description": "Una plataforma que digitaliza el transporte interurbano: reserva de viajes con boletos en PDF y código QR, envío de paquetes con seguimiento en tiempo real, integración de pagos con FedaPay y un panel para los conductores."
+        },
+        "jen": {
+            "name": "JEN ",
+            "description": "Una plataforma de boletería en línea creada para la Jornada del Estudiante Naturalista en Ouidah. Los asistentes pagan con mobile money (FedaPay) y reciben un boleto PDF estilo tarjeta de embarque, con un código QR firmado criptográficamente que evita la falsificación. En la entrada, una interfaz de control protegida con PIN escanea y valida los boletos, incluso sin conexión a internet. Se vendieron alrededor de 250 boletos durante el evento."
+        }
+    },
+    "About": {
+        "title": "Sobre mí",
+        "paragraph1": "¡Hola! Soy Gildas AHOUANDJINOU, Desarrollador Full-Stack con certificación en desarrollo web y móvil. Ayudo a empresas, startups y emprendedores a transformar sus ideas en aplicaciones web y móviles a medida, confiables y listas para rendir al máximo.",
+        "paragraph2": "Intervengo en todas las etapas de creación de un producto digital desde el análisis de las necesidades y la experiencia de usuario hasta el desarrollo front-end y back-end y la puesta en línea. Mi enfoque es simple diseñar interfaces claras, rápidas y escalables que faciliten de verdad el día a día de sus usuarios.",
+        "paragraph3": "Paralelamente al desarrollo web y móvil, aprovecho mis competencias en inteligencia artificial, machine learning y robótica para integrar automatización, aprovechar los datos o añadir funciones inteligentes a los proyectos que lo requieran. Esto me permite aportar una visión técnica completa y soluciones adaptadas a los desafíos actuales.",
+        "paragraph4": "Autónomo, riguroso y orientado a resultados, doy especial importancia a la claridad en la comunicación, al cumplimiento de los plazos y a la calidad del código. Si tiene una idea que concretar, un producto que lanzar o un sistema que optimizar, hablemos de su proyecto para construir juntos una solución fiable y de alto rendimiento.",
+        "photoAlt": "Retrato de Gildas Ahouandjinou"
+    },
+    "Footer": {
+        "cookies": "Preferencias de cookies",
+        "cookiesTitle": "Cookies",
+        "cookiesIntro": "Este sitio no utiliza cookies publicitarias ni herramientas de seguimiento. Solo guarda tu elección de idioma para mostrarte el sitio en el idioma correcto en tu próxima visita.",
+        "cookieLocale": "Recuerda el idioma elegido (EN, FR o ES).",
+        "cookieEssential": "Esencial",
+        "cookiesNone": "Si algún día se añaden herramientas de analítica, podrás aceptarlas o rechazarlas aquí.",
+        "close": "Cerrar"
+    },
+    "Skills": {
+  "title": "Mis habilidades",
+  "subtitle": "Habilidades construidas a través de proyectos reales",
+  "projectsLabel": "Proyectos:",
+  "categories": {
+    "frontend": {
+      "title": "Desarrollo Frontend",
+      "description": "Creación de interfaces web y móviles modernas, responsivas y cuidadas para una buena experiencia de usuario.",
+      "projects": "este portafolio, Busway Africa, venta de entradas JEN"
+    },
+    "backend": {
+      "title": "Desarrollo Backend",
+      "description": "Diseño de APIs, gestión de datos e integración de pagos para aplicaciones web y móviles.",
+      "projects": "API de Busway Africa, venta de entradas JEN (pagos con FedaPay)"
+    },
+    "data": {
+      "title": "Análisis de datos",
+      "description": "Exploración, análisis y modelado de datos, especialmente en salud, ecología y epidemiología.",
+      "projects": "notebooks de análisis y modelado (Python, R)"
+    },
+    "ai": {
+      "title": "Inteligencia Artificial",
+      "description": "Aprendizaje de los fundamentos del machine learning para construir modelos que aprenden a partir de los datos.",
+      "projects": "formación en curso en machine learning y robótica"
+    }
+  }
+},
+"Contact": {
+  "title": "Contacto",
+  "subtitle": "¿Tienes un proyecto, una colaboración o simplemente una pregunta? No dudes en escribirme.",
+  "cta": "Envíame un correo"
+},
+    "Nav": {
+        "home": "Inicio",
+        "about": "Sobre mí",
+        "projects": "Proyectos",
+        "skills": "Habilidades",
+        "contact": "Contacto",
+        "language": "Idioma"
+    }
+}

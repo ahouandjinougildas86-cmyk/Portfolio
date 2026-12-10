@@ -1,0 +1,85 @@
+{
+    "Metadata": {
+        "title": "Gildas Ahouandjinou | Full-Stack Developer & Data Analyst",
+        "description": "Full-Stack Web & Mobile developer and biostatistics data analyst, available for freelance missions."
+    },
+    "Hero": {
+        "photoAlt": "Portrait of Gildas Ahouandjinou",
+        "badge": "Available for freelance projects",
+        "greeting": "Hi, I'm",
+        "title": "Full-Stack Developer & Data Analyst",
+        "subtitle": "I design web and mobile applications that deliver an exceptional user experience using Next.js, Vue.js, Node.js, Dart, and Tailwind CSS. I turn your ideas into high-performing, tailored digital solutions, and turn biomedical and field data into clear, reliable insights.",
+        "ctaWork": "View my work",
+        "ctaContact": "Let's talk"
+    },
+    "Projects": {
+        "title": "My projects",
+        "subtitle": "Real products I designed, built and shipped.",
+        "live": "View live demo",
+        "busway": {
+            "name": "Busway Africa",
+            "description": "A platform that digitalizes intercity transport: trip booking with PDF tickets and QR codes, parcel shipping with real-time tracking, FedaPay payment integration, and a dashboard for drivers."
+        },
+        "jen": {
+            "name": "JEN",
+            "description": "An online ticketing platform built for the Naturalist Student Day in Ouidah. Attendees pay by mobile money (FedaPay) and receive a boarding-pass style PDF ticket with a cryptographically signed QR code that prevents forgery. At the entrance, a PIN-protected scanning interface checks and validates tickets, even without an internet connection. About 250 tickets were sold for the event."
+        }
+    },
+    "About": {
+        "title": "About me",
+        "paragraph1": "Hello! I'm Gildas AHOUANDJINOU, a Full-Stack Developer holding a Certificate in Web and Mobile Development. I help businesses, startups, and project founders turn their ideas into custom, reliable, and high-performing web and mobile applications.",
+        "paragraph2": "I take part in every stage of building a digital product from understanding needs and user experience to front-end and back-end development and going live. My approach is simple design clear, fast and scalable interfaces that genuinely make your users' daily lives easier.",
+        "paragraph3": "Alongside web and mobile development, I put my skills in Artificial Intelligence, Machine Learning, Robotics and Biogical to work to add automation, make use of data or build smart features into projects that call for them. This gives me a complete technical perspective and solutions suited to today's challenges.",
+        "paragraph4": "Autonomous, rigorous and results-oriented, I place particular importance on clear communication, meeting deadlines and code quality. If you have an idea to bring to life, a product to launch or a system to optimize, let's talk about your project and build a reliable, high-performing solution together.",
+        "photoAlt": "Portrait of Gildas Ahouandjinou"
+    },
+    "Footer": {
+        "cookies": "Cookie preferences",
+        "cookiesTitle": "Cookies",
+        "cookiesIntro": "This site uses no advertising cookies or tracking tools. It only stores your language choice so the site opens in the right language on your next visit.",
+        "cookieLocale": "Remembers your chosen language (EN, FR or ES).",
+        "cookieEssential": "Essential",
+        "cookiesNone": "If analytics tools are ever added, you will be able to accept or decline them here.",
+        "close": "Close"
+    },
+   "Skills": {
+  "title": "My skills",
+  "subtitle": "Skills built through real-world projects",
+  "projectsLabel": "Projects:",
+  "categories": {
+    "frontend": {
+      "title": "Frontend Development",
+      "description": "Building modern, responsive and polished web and mobile interfaces for a great user experience.",
+      "projects": "this portfolio, Busway Africa, JEN ticketing"
+    },
+    "backend": {
+      "title": "Backend Development",
+      "description": "Designing APIs, managing data and integrating payments for web and mobile applications.",
+      "projects": "Busway Africa API, JEN ticketing (FedaPay payments)"
+    },
+    "data": {
+      "title": "Data Analysis",
+      "description": "Exploring, analysing and modelling data, especially in health, ecology and epidemiology.",
+      "projects": "analysis and modelling notebooks (Python, R)"
+    },
+    "ai": {
+      "title": "Artificial Intelligence",
+      "description": "Learning the foundations of machine learning to build models that learn from data.",
+      "projects": "ongoing training in machine learning and robotics"
+    }
+  }
+},
+"Contact": {
+  "title": "Contact",
+  "subtitle": "Have a project, a collaboration in mind or just a question? Feel free to reach out.",
+  "cta": "Email me"
+},
+    "Nav": {
+        "home": "Home",
+        "about": "About",
+        "projects": "Projects",
+        "skills": "Skills",
+        "contact": "Contact",
+        "language": "Language"
+    }
+}

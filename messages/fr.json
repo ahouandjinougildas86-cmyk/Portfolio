@@ -1,0 +1,81 @@
+{
+    "Metadata": {
+        "title": "Gildas Ahouandjinou | Développeur Full-Stack & Analyste de données",
+        "description": "Développeur Full-Stack Web & Mobile et analyste de données biostatistiques, disponible en freelance."
+    },
+    "Hero": {
+        "photoAlt": "Portrait de Gildas Ahouandjinou",
+        "badge": "Disponible pour des missions freelance",
+        "greeting": "Bonjour, je suis",
+        "title": "Développeur Full-Stack & Analyste de données",
+        "subtitle": "Je conçois des applications web et mobiles offrant une expérience utilisateur exceptionnelle avec Next.js, Vue.js, Node.js, Dart et Tailwind CSS. Je transforme vos idées en solutions numériques performantes et sur mesure et je transforme des données biomédicales et de terrain en analyses claires et fiables.",
+        "ctaWork": "Voir mes projets",
+        "ctaContact": "Me contacter"
+    },
+    "Projects": {
+        "title": "Mes projets",
+        "subtitle": "Des produits réels que j'ai conçus, développés et livrés.",
+        "live": "Voir la démo en ligne",
+        "busway": {
+            "name": "Busway Africa",
+            "description": "Une plateforme interactive qui digitalise le transport interurbain : les réservations de trajets avec un e-ticket PDF munis d'un QR code, les expéditions de colis avec un suivi en temps réel, intégration du paiement FedaPay et tableau de bord pour les chauffeurs et administraction."
+        },
+        "jen": {
+            "name": "JEN",
+            "description": "Plateforme de billetterie en ligne créée pour la Journée de l'Étudiant Naturaliste à Ouidah. Les participants paient par mobile money (FedaPay) et reçoivent un billet PDF, avec un QR code signé cryptographiquement pour empêcher la falsification. À l'entrée, une interface de contrôle protégée par code PIN scanne et valide les billets, même sans connexion internet. Environs 250 billets ont été vendus lors de l'événement."
+        }
+    },
+    "About": {
+        "title": "À propos de moi",
+        "paragraph1": "Bonjour ! Je suis Gildas AHOUANDJINOU, Développeur Full-Stack Titulaire d'une Attestation en développement web et mobile. J'aide les entreprises, les startups et les porteurs de projets à transformer leurs idées en applications web et mobiles sur mesure, fiables et prêtes à performer.",
+        "paragraph2": "J'interviens sur toutes les étapes de création d'un produit numérique  de la réflexion autour des besoins et de l'expérience utilisateur jusqu'au développement front-end, back-end et la mise en ligne. Mon approche est simple concevoir des interfaces claires, rapides et évolutives qui facilitent vraiment le quotidien de vos utilisateurs.",
+        "paragraph3": "En parallèle du développement web et mobile, je mets à profit mes compétences en Intelligence Artificielle, Machine Learning, Robotique et en Biologie pour intégrer de l'automatisation, exploiter les données ou ajouter des fonctionnalités intelligentes aux projets qui le demandent. Cela me permet d'apporter un regard technique complet et des solutions adaptées aux défis actuels.",
+        "paragraph4": "Autonome, rigoureux et orienté résultats, j'accorde une importance particulière à la clarté des échanges, au respect des délais et à la qualité du code. Si vous avez une idée à concrétiser, un produit à lancer ou un système à optimiser, discutons de votre projet pour bâtir ensemble une solution fiable et performante.",
+        "photoAlt": "Portrait de Gildas Ahouandjinou"
+    },
+    "Footer": {
+        "cookies": "Préférences relatives aux cookies",
+        "cookiesTitle": "Cookies",
+        "cookiesIntro": "Ce site n'utilise aucun cookie publicitaire ni outil de suivi. Il enregistre seulement votre choix de langue pour vous afficher le site dans la bonne langue lors de votre prochaine visite.",
+        "cookieLocale": "Mémorise la langue choisie (EN, FR ou ES).",
+        "cookieEssential": "Essentiel",
+        "cookiesNone": "Si des outils de mesure d'audience sont ajoutés un jour, vous pourrez les accepter ou les refuser ici.",
+        "close": "Fermer"
+    },
+    "Skills": {
+  "title": "Mes compétences",
+  "subtitle": "Des compétences construites à travers des projets concrets",
+  "projectsLabel": "Projets :",
+  "categories": {
+    "frontend": {
+      "title": "Développement Frontend",
+      "description": "Création d'interfaces web et mobiles modernes, responsives et soignées pour une bonne expérience utilisateur."
+    },
+    "backend": {
+      "title": "Développement Backend",
+      "description": "Conception d'API, gestion des données et intégration de paiements pour des applications web et mobiles."
+    },
+    "data": {
+      "title": "Analyse de données",
+      "description": "Exploration, analyse et modélisation de données, notamment en santé, écologie et épidémiologie."
+    },
+    "ai": {
+      "title": "Intelligence Artificielle",
+      "description": "Apprentissage des bases du machine learning pour construire des modèles qui apprennent à partir des données."
+    }
+  }
+},
+"Contact": {
+  "title": "Contact",
+  "subtitle": "Un projet, une collaboration ou une simple question ? N'hésitez pas à me contacter.",
+  "cta": "Envoyez-moi un email"
+},
+    "Nav": {
+        "home": "Accueil",
+        "about": "À propos",
+        "projects": "Projets",
+        "skills": "Compétences",
+        "contact": "Contact",
+        "language": "Langue"
+    }
+}
